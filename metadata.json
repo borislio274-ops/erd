@@ -1,0 +1,6 @@
+{
+  "name": "BeatLock",
+  "description": "Visual overlay calibration and color-detection autoplayer studio for Beat Battle, supporting directional arrows, hold notes, snowflakes, and switch notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
